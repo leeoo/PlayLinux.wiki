@@ -1,0 +1,8 @@
+Q: 怎么查看Octopi更新系统或软件时报“error:failed to commit transaction (conflicting files)”错误对应的具体信息？  
+A: 在Octopi中commit后的Confirmation对话框中点击“Run in terminal”按钮，即可在弹出来的terminal中看到具体的错误信息。
+
+Q: 怎么更新系统及软件数据库？  
+A: terminal下输入以下命令
+```Bash
+pacman -Sy
+```

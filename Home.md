@@ -1,8 +1,8 @@
 Welcome to the PlayLinux wiki!
 
-LXQt for Debian/Ubuntu/Manjaro/Arch
+Play Debian/Ubuntu/Manjaro/Arch Linux based on LXQt desktop enviorment.
 
 
-### Tools
+### Virtual machine tools
 VMware Player  
 ~~Virtual Box~~

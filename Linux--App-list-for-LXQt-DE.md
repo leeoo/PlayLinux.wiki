@@ -1,4 +1,4 @@
-base
+Base
 -----
 * PyQt 5
 * Java JDK 1.8
@@ -28,26 +28,26 @@ IDE
 * Spyder
 * Ninja IDE
 
-text editor
+Text editor
 ------------
 * Sublime Text 3
 * SciTE
 
-ebook reader
+Ebook reader
 ------------
 * Calibre (with Kindle Unpack plugin)
 * Sigil
 * Azardi
 
-tools
+Tools
 ------
 * Beyond Compare
 
-misc
+Misc
 -----
 * Fcitx (Fcitx Qt5)
 
-office
+Office
 -------
 * LibreOffice
 * WPS for Linux

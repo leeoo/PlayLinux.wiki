@@ -7,6 +7,6 @@ A: terminal下输入以下命令
 pacman -Sy
 ```
 
-Q: 怎么更新Arch Linux软件更新源？
+Q: 怎么更新Arch Linux软件更新源？  
 A: 参考http://ihacklog.com/post/fastest-archlinux-repo-in-china.html  
 http://www.ourys.com/post/archlinux-mirrorlist.html

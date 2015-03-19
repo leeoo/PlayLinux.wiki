@@ -1,4 +1,4 @@
-Q: 切换系统语言为简体中文后，终端内的英文字体显示成中文的“全角”样式了，非常难看，如何恢复正常英文的显示方式？
+Q: 切换系统语言为简体中文后，终端内的英文字体显示成中文的“全角”样式了，非常难看，如何恢复正常英文的显示方式？ 
 A: 开始 > 首选项 > Manjaro Settings Manager > Language > Detailed Settings > Display Language > CType > English - United States(en_US.UTF-8)
 
 Q: 怎么查看Octopi更新系统或软件时报“error:failed to commit transaction (conflicting files)”错误对应的具体信息？  

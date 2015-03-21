@@ -1,3 +1,4 @@
+```
 ##
 ## /etc/pacman-mirrors.conf
 ##
@@ -20,4 +21,4 @@ MirrorlistsDir="/etc/pacman.d/mirrors"
 ## Output mirrorlist
 OutputMirrorlist="/etc/pacman.d/mirrorlist"
 
-
+```

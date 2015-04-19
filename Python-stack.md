@@ -1,45 +1,45 @@
 
 ## Base
-setuptools
-Pip
-Virtualenv
-iPython
-PyPy
+* setuptools
+* Pip
+* Virtualenv
+* iPython
+* PyPy
 
 ## Web
-Flask
-Werkzeug
-Django
-Pyramid
-Tornado
-Bottle
-BeautifulSoup
-Jinja2
-Requests
+* Flask
+* Werkzeug
+* Django
+* Pyramid
+* Tornado
+* Bottle
+* BeautifulSoup
+* Jinja2
+* Requests
 
 ### Flask plugins
-Flask-Babel
-Flask-Bootstrap
-Flask-Cache
-Flask-Principal
-Flask-REST
-Flask-SQLAlchemy
-Flask-Uploads
-Flask-WTF
+* Flask-Babel
+* Flask-Bootstrap
+* Flask-Cache
+* Flask-Principal
+* Flask-REST
+* Flask-SQLAlchemy
+* Flask-Uploads
+* Flask-WTF
 
 ## Database/ORM/DB Driver
-SQLAlchemy
-Psycopg2
-Pg8000
+* SQLAlchemy
+* Psycopg2
+* Pg8000
 
 ## Testing
-Nose
-Mockito
+* Nose
+* Mockito
 
-Arrow
+* Arrow
 
-Pillow
+* Pillow
 
 ## misc
-pythis
-Fabric
+* pythis
+* Fabric

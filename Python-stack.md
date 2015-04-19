@@ -44,10 +44,11 @@
 * Nose
 * Mockito
 
-* Arrow
-
-* Pillow
+## Data Analysis
+* Pandas
 
 ## Misc
 * pythis
 * Fabric
+* Arrow
+* Pillow

@@ -5,6 +5,14 @@
 * Virtualenv
 * iPython
 * PyPy
+* PyQt
+* PySide
+
+## IDE/Editor
+* PyCharm
+* Spyder
+* Eric
+* Sublime Text
 
 ## Web
 * Flask

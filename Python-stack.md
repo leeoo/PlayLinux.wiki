@@ -40,6 +40,6 @@
 
 * Pillow
 
-## misc
+## Misc
 * pythis
 * Fabric

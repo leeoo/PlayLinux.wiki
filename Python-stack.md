@@ -1,12 +1,12 @@
 
-# Base
+## Base
 setuptools
 Pip
 Virtualenv
 iPython
 PyPy
 
-# Web
+## Web
 Flask
 Werkzeug
 Django
@@ -17,7 +17,7 @@ BeautifulSoup
 Jinja2
 Requests
 
-# Flask plugins
+### Flask plugins
 Flask-Babel
 Flask-Bootstrap
 Flask-Cache
@@ -27,18 +27,19 @@ Flask-SQLAlchemy
 Flask-Uploads
 Flask-WTF
 
-# Database/ORM/DB Driver
+## Database/ORM/DB Driver
 SQLAlchemy
 Psycopg2
 Pg8000
 
-# Testing
+## Testing
 Nose
+Mockito
 
 Arrow
 
 Pillow
 
-# misc
+## misc
 pythis
 Fabric

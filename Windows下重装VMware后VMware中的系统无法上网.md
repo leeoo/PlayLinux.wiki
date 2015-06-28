@@ -9,4 +9,4 @@ VMware中的虚拟机均设置为NAT模式上网
 在主机中依次
 开始 > 运行 > services.msc > 找到VMware NAT Service和VMware DHCP Service，先右击VMware DHCP Service，点击“停止”，然后开启“VMware NAT Service”，再开启“VMware DHCP Service”。
 
-### PS: 如果还是不行，可能是VMware没有正确安装，考虑重装VMware。
+#### PS: 如果还是不行，可能是VMware没有正确安装，考虑重装VMware。

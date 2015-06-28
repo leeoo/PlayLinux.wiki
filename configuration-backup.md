@@ -121,6 +121,7 @@ Include = /etc/pacman.d/mirrorlist
 ```
 
 ```
+## /etc/pacman.d/mirrorlist
 ##
 ## Manjaro Linux repository mirrorlist
 ## Generated on 14 March 2015 14:31

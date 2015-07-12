@@ -8,7 +8,6 @@ Base
 * Virtualenv
 * iPython
 * Git
-* Fish
 * Otter-Browser
 * QupZilla
 * Firefox
@@ -48,6 +47,9 @@ Tools
 Misc
 -----
 * Fcitx (Fcitx Qt5)
+* QTerminal
+* Fish
+* wbar
 
 Office
 -------

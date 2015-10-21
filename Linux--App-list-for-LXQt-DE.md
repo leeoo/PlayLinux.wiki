@@ -33,8 +33,8 @@ Java Ci related tools
 * Jenkins
 * Sonar (Sonar-runner, Sonar-Qube)
 * ReviewBoard
-* JaCoCo
-* Maven
+* JaCoCo / Cobertura
+* Maven / Gradle / ~Ant~
 * GitLab
 
 Text editor

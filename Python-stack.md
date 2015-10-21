@@ -49,6 +49,13 @@
 
 ## Misc
 * pythis
-* Fabric
 * Arrow
 * Pillow
+
+## Ci
+* Fabric / Buildot
+* coverage - 生成代码测试覆盖率
+* ForgeryPy - 数据伪造工具
+* selenium - 著名的E2E测试服务器
+* mock - 对象、接口伪装工具
+* Nose / PyTest / Mockito

@@ -52,7 +52,7 @@
 * Arrow
 * Pillow
 
-## Ci
+## TDD & Ci
 * Fabric / Buildot
 * coverage - 生成代码测试覆盖率
 * ForgeryPy - 数据伪造工具

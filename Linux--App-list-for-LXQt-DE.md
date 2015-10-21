@@ -28,6 +28,14 @@ IDE
 * Spyder
 * Ninja IDE
 
+Java Ci related tools
+---------------------
+* Jenkins
+* Sonar (Sonar-runner, Sonar-Qube)
+* ReviewBoard
+* JaCoCo
+* GitLab
+
 Text editor
 ------------
 * Sublime Text 3

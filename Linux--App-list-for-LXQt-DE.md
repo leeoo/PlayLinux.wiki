@@ -34,6 +34,7 @@ Java Ci related tools
 * Sonar (Sonar-runner, Sonar-Qube)
 * ReviewBoard
 * JaCoCo
+* Maven
 * GitLab
 
 Text editor
@@ -58,6 +59,7 @@ Misc
 * Fish
 * wbar
 * Plank (A dock on Linux, Q:怎么固定程序到Dock上？A:打开程序后，在Plank面板上右击程序图标然后勾选“固定在Dock上”即可！)
+* Docker
 
 Office
 -------

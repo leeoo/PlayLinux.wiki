@@ -160,6 +160,11 @@ Server = http://mirror.bjtu.edu.cn/manjaro/stable/$repo/$arch
 ## Last Sync : 99:99
 Server = http://ftp.cuhk.edu.hk/pub/Linux/manjaro/stable/$repo/$arch
 
+## Location  : China
+## Time      : 5.831
+## Last Sync : 3:21
+Server = http://mirrors.tuna.tsinghua.edu.cn/manjaro/stable/$repo/$arch
+
 ## China
 Server = http://mirrors.163.com/archlinux/$repo/os/$arch
 Server = http://mirror.bjtu.edu.cn/archlinux/$repo/os/$arch

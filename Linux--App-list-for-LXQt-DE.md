@@ -11,6 +11,7 @@ Base
 * Otter-Browser
 * QupZilla
 * Firefox
+* Vivaldi
 * ScreenGrab (Looks like it can't appear in Octopi search result...)
 
 Database
@@ -22,13 +23,14 @@ Database
 IDE
 ----
 * PyCharm
-* Eric
+* ~Eric~
 * Eclipse
+* IDEA Community
 * Android Studio
-* Spyder
-* Ninja IDE
+* ~Spyder~
+* ~Ninja IDE~
 
-Java Ci related tools
+Java CI related tools
 ---------------------
 * Jenkins
 * Sonar (Sonar-runner, Sonar-Qube)
@@ -41,6 +43,9 @@ Text editor
 ------------
 * Sublime Text 3
 * SciTE
+* Brackets
+* VS Code
+* Atom
 
 Ebook reader
 ------------

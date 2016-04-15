@@ -1,6 +1,7 @@
 Base
 -----
 * PyQt 5 (若Manjaro LXQt系统中已内置PyQt，但找不到Qt Designer，则需要到Octopi里安装qt5-tools！)
+* PySide2
 * Java JDK 1.8
 * PyPy3
 * Wine

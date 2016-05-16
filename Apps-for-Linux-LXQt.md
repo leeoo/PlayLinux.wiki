@@ -62,7 +62,8 @@ Misc
 -----
 * Fcitx (Fcitx Qt5)
 * QTerminal
-* Fish
+* Zsh (Oh-my-zsh)
+* Fish (Oh-my-fish)
 * wbar
 * Plank (A dock on Linux, Q:怎么固定程序到Dock上？A:打开程序后，在Plank面板上右击程序图标然后勾选“固定在Dock上”即可！)
 * Docker

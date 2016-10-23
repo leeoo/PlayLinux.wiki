@@ -40,19 +40,18 @@
 * Psycopg2
 * Pg8000
 
-## Testing
-* Nose
-* Mockito
-
 ## Data Analysis
 * Pandas
+* PySpark
 
 ## Misc
 * pythis
 * Arrow
 * Pillow
+* Matplotlib
+* Scrapy
 
-## TDD & Ci
+## Testing, TDD & Ci
 * Fabric / Buildot
 * coverage - 生成代码测试覆盖率
 * ForgeryPy - 数据伪造工具

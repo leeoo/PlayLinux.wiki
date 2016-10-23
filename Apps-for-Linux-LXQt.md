@@ -13,6 +13,7 @@ Base
 * QupZilla
 * Firefox
 * Vivaldi
+* QtWeb
 * ScreenGrab (Looks like it can't appear in Octopi search result...)
 
 Database

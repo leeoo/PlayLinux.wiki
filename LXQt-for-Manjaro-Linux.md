@@ -2,10 +2,11 @@
 ```Bash
 sudo pacman-mirrors -c China -g
 ```
+see http://tieba.baidu.com/p/4804949204
 
 ### 中文“口口口”乱码问题
 
-~~拷贝一个TTF类型的中文字体到/usr/share/fonts/TTF目录下重启即可。（我目前用的是网上修改版本的微软雅黑字体）~~  
+~~拷贝一个TTF类型的中文字体到/usr/share/fonts/TTF目录下重启即可。~~  
 * 方案一
 建议使用Adobe与Google合作开发的开源字体——思源字体，只需拷贝NotoSansHans-Regular.otf ([百度网盘下载](http://pan.baidu.com/s/1kTC9TB5)) 到 /usr/share/fonts/OTF目录下重启即可。
 * 方案二

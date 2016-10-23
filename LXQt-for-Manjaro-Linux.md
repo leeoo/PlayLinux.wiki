@@ -2,7 +2,7 @@
 ```Bash
 sudo pacman-mirrors -c China -g
 ```
-see http://tieba.baidu.com/p/4804949204
+参见 http://tieba.baidu.com/p/4804949204
 
 ### 中文“口口口”乱码问题
 

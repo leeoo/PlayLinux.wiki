@@ -37,7 +37,7 @@ Java CI related tools
 * Sonar (Sonar-runner, Sonar-Qube)
 * ReviewBoard
 * JaCoCo / Cobertura
-* Maven / Gradle / ~Ant~
+* Maven / Gradle / ~~Ant~~
 * GitLab
 
 Text editor

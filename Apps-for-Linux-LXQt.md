@@ -24,12 +24,12 @@ Database
 IDE
 ----
 * PyCharm
-* ~Eric~
-* Eclipse
+* ~~Eric~~
 * IDEA Community
+* ~~Eclipse~~
 * Android Studio
-* ~Spyder~
-* ~Ninja IDE~
+* ~~Spyder~~
+* ~~Ninja IDE~~
 
 Java CI related tools
 ---------------------
@@ -50,9 +50,9 @@ Text editor
 
 Ebook reader
 ------------
-* Calibre (with Kindle Unpack plugin)
-* Sigil
 * Azardi
+* Sigil
+* Calibre (with Kindle Unpack plugin)
 
 Tools
 ------

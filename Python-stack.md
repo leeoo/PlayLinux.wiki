@@ -10,8 +10,9 @@
 
 ## IDE/Editor
 * PyCharm
-* Spyder
-* Eric
+* ~~Spyder~~
+* ~~Eric~~
+* ~~Ninja IDE~~
 * Sublime Text
 
 ## Web

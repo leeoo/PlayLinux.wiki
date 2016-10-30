@@ -16,13 +16,13 @@ See https://wiki.archlinux.org/index.php/Fonts#.28Mainly.29_Chinese
 
 ### 登录系统后自动启动应用程序
 https://wiki.archlinux.org/index.php/LXQt_(简体中文)
-# 界面方式打开
+#### 界面方式打开
 // 中文
 LXQt 主菜单中依次点击 -> 首选项 -> LXQt 设置 -> LXQt 会话设置。
 // 英文
 主菜单 > Prefercences > LXQt settings > Session Settings > Autostart
 
-# 命令行方式打开
+#### 命令行方式打开
 ```Bash
 lxqt-config-session
 ```

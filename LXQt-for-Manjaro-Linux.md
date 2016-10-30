@@ -6,12 +6,13 @@ sudo pacman-mirrors -c China -g
 
 ### 中文“口口口”乱码问题
 
-~~拷贝一个TTF类型的中文字体到/usr/share/fonts/TTF目录下重启即可。~~  
 * 方案一
 建议使用Adobe与Google合作开发的开源字体——思源字体，只需拷贝NotoSansHans-Regular.otf ([百度网盘下载](http://pan.baidu.com/s/1kTC9TB5)) 到 /usr/share/fonts/OTF目录下重启即可。
 * 方案二
 See https://wiki.archlinux.org/index.php/Fonts#.28Mainly.29_Chinese
 从Octopi中安装“adobe-source-han-sans-cn-fonts”(Simplified Chinese OpenType/CFF fonts)然后重启即可！
+* 方案三
+~~拷贝一个TTF类型的中文字体到/usr/share/fonts/TTF目录下重启即可。~~  
 
 ### 安装Fcitx输入法
 

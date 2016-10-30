@@ -4,5 +4,5 @@ Play Debian/Ubuntu/Manjaro/Arch Linux based on LXQt desktop enviorment.
 
 
 ### Virtual machine tools
-VMware Player  
+~~VMware Player~~
 Virtual Box

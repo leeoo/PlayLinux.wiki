@@ -1,6 +1,6 @@
 Welcome to the PlayLinux wiki!
 
-Play Debian/Ubuntu/Manjaro/Arch Linux based on LXQt desktop enviorment.
+Play Manjaro/Arch Linux/Debian/Ubuntu based on LXQt desktop enviorment.
 
 
 ### Virtual machine tools

@@ -2,7 +2,11 @@
 ```Bash
 sudo pacman-mirrors -c China -g
 ```
-参见 http://tieba.baidu.com/p/4804949204
+参见 http://tieba.baidu.com/p/4804949204  
+注：设置软件更新源后需要运行以下命令以避免不能正常安装软件包
+```Bash
+sudo pacman -Syy
+```
 
 ### 中文“口口口”乱码问题
 

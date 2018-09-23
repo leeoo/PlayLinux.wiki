@@ -5,8 +5,8 @@
 * Virtualenv
 * iPython
 * PyPy
-* PyQt
 * PySide
+* ~~PyQt~~
 
 ## IDE/Editor
 * PyCharm

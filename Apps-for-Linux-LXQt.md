@@ -47,7 +47,7 @@ Text editor
 * SciTE
 * Brackets
 * VS Code
-* Atom
+* ~~Atom~~
 
 Ebook reader
 ------------

@@ -11,6 +11,10 @@ pacman -Sy
 ```
 
 Q: 怎么更新Arch Linux软件更新源？  
-A: 参考以下  
+A: 
+通过pacman-mirrors切换到中国地区的镜像源
+sudo pacman-mirrors -c China
+
+或者参考以下  
 http://ihacklog.com/post/fastest-archlinux-repo-in-china.html  
 http://www.ourys.com/post/archlinux-mirrorlist.html

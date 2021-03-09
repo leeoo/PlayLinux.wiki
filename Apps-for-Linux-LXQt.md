@@ -7,7 +7,7 @@ Base
 * PyPy3
 * Wine
 * Pip
-* ~~Virtualenv~~  // Python 3 下直接使用 python -m venv <your_virtual_env_dir>
+* ~~Virtualenv~~  // Python 3 下直接使用 `python -m venv <your_virtual_env_dir>`
 * iPython
 * Git
 * Otter-Browser

@@ -7,7 +7,7 @@ Base
 * PyPy3
 * Wine
 * Pip
-* Virtualenv
+* ~~Virtualenv~~  // 使用 Python -m venv <your_virtual_env_dir>
 * iPython
 * Git
 * Otter-Browser

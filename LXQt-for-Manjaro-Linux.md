@@ -16,7 +16,7 @@ See https://wiki.archlinux.org/index.php/Fonts#.28Mainly.29_Chinese
 * 方案二  
 建议使用Adobe与Google合作开发的开源字体——思源字体，只需拷贝NotoSansHans-Regular.otf ([百度网盘下载](http://pan.baidu.com/s/1kTC9TB5)) 到 /usr/share/fonts/OTF目录下重启即可。
 * 方案三（仅当无法联网时使用）  
-~~拷贝一个TTF类型的中文字体到/usr/share/fonts/TTF目录下重启即可。~~  
+拷贝一个TTF类型的中文字体到/usr/share/fonts/TTF目录下重启即可。  
 
 ### 登录系统后自动启动应用程序
 https://wiki.archlinux.org/index.php/LXQt_(简体中文)
